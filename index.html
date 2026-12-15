@@ -31,7 +31,8 @@ h1 { font: 400 clamp(2.5rem, min(8vw, 11svh), 5.5rem)/1.02 "Young Serif", Georgi
 p { max-width: 34rem; font-size: clamp(.875rem, 4vw, 1.0625rem); margin-top: clamp(.75rem, 2svh, 1.25rem); text-wrap: balance; }
 /* 14vw keeps the street wide enough to reach both edges without cropping the roofs */
 .street { display: block; width: 100%; height: max(14vw, min(40svh, 31rem)); flex: none; }
-footer { background: #1c2f4a; color: #fffdf6; text-align: center; font-size: .8125rem; padding: 0 1.5rem clamp(.75rem, 2.5svh, 1.75rem); }
+/* Sticky so iPhone Safari carries the navy on behind its toolbar */
+footer { position: sticky; bottom: 0; background: #1c2f4a; color: #fffdf6; text-align: center; font-size: .8125rem; padding: 0 1.5rem clamp(.75rem, 2.5svh, 1.75rem); }
 footer img { display: block; width: clamp(7rem, 17svh, 10rem); height: auto; margin: 0 auto clamp(.5rem, 1.5svh, 1rem); }
 footer p { max-width: none; font-size: inherit; margin: 0; }
 </style>
