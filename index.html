@@ -28,12 +28,12 @@ html { background: #1c2f4a; } /* shows below the footer, behind mobile browser t
 body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: #bfdcea; color: #1c2f4a; font: 1.0625rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
 main { flex: 1; display: grid; align-content: center; justify-items: center; text-align: center; padding: clamp(1.25rem, 4svh, 3rem) 1.5rem; }
 h1 { font: 400 clamp(2.5rem, min(8vw, 11svh), 5.5rem)/1.02 "Young Serif", Georgia, serif; letter-spacing: -.02em; text-wrap: balance; }
-p { max-width: 34rem; margin-top: clamp(.75rem, 2svh, 1.25rem); text-wrap: balance; }
+p { max-width: 34rem; font-size: clamp(.875rem, 4vw, 1.0625rem); margin-top: clamp(.75rem, 2svh, 1.25rem); text-wrap: balance; }
 /* 14vw keeps the street wide enough to reach both edges without cropping the roofs */
 .street { display: block; width: 100%; height: max(14vw, min(40svh, 31rem)); flex: none; }
 footer { background: #1c2f4a; color: #fffdf6; text-align: center; font-size: .8125rem; padding: 0 1.5rem clamp(.75rem, 2.5svh, 1.75rem); }
 footer img { display: block; width: clamp(7rem, 17svh, 10rem); height: auto; margin: 0 auto clamp(.5rem, 1.5svh, 1rem); }
-footer p { max-width: none; margin: 0; }
+footer p { max-width: none; font-size: inherit; margin: 0; }
 </style>
 </head>
 <body>
